@@ -1,0 +1,89 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6efdc">
+  <meta name="description" content="Lemon Cakes & Others: pastelería y comidas caseras en Monte Grande. Retiro y entregas.">
+  <title>Lemon Cakes & Others | Cosas ricas, hechas en casa</title>
+  <link rel="icon" type="image/png" href="assets/lemon-cakes-logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Lemon Cakes & Others, inicio"><img class="brand-logo" src="assets/lemon-cakes-logo.png" alt=""> lemon <b>cakes</b> <small>& others</small></a>
+    <nav aria-label="Navegación principal"><a href="#menu">Qué hacemos</a><a href="#visitanos">Dónde estamos</a><a href="https://www.instagram.com/lemonscakes_others/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></nav>
+    <a class="nav-cta" href="#menu">Descubrí el menú <span>↗</span></a>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> HECHO EN CASA · MONTE GRANDE</p>
+        <h1>Un antojo<br>siempre tiene<br><em>su momento.</em></h1>
+        <p class="intro">De algo dulce para compartir a una comida rica que te salva el día. En Lemon hacemos un poco de todo, siempre con mucho amor.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">Conocé lo que hacemos <span>↓</span></a><p>Retirá por casa<br>o te lo acercamos</p></div>
+      </div>
+      <div class="hero-index">01 <span>—</span> LEMON & OTHERS</div>
+    </section>
+    <div class="ticker" aria-hidden="true"><span>PASTELERÍA</span> ✳ <span>COMIDA CASERA</span> ✳ <span>ALGO RICO, SIEMPRE</span> ✳ <span>PASTELERÍA</span> ✳ <span>COMIDA CASERA</span> ✳</div>
+    <section class="offer section" id="menu">
+      <div class="section-heading"><p class="eyebrow">NUESTRO UNIVERSO</p><h2>¿Dulce o salado?<br><em>Acá hay de todo.</em></h2><p>Estamos para ese cumple, esa juntada o ese día en que no querés cocinar. Mirá lo que hacemos.</p></div>
+      <div class="cards">
+        <article class="offer-card sweet"><div class="card-visual cake-visual"><span>para el cafecito<br>y los festejos</span><b>🍰</b></div><div class="card-meta"><div><p class="eyebrow">01 · DULCE</p><h3>Pastelería</h3><p>Tortas, cosas ricas y algo dulce para compartir.</p></div><span class="card-arrow">↗</span></div><a class="card-link" href="#menu-pasteleria" aria-controls="carta">Ver menú dulce <span>↓</span></a></article>
+        <article class="offer-card savory"><div class="card-visual savory-visual"><span>para compartir<br>o resolver el día</span><b>🍕</b></div><div class="card-meta"><div><p class="eyebrow">02 · SALADO</p><h3>Comidas</h3><p>Sánguches de mila, pizzas, perniles, pastas y más.</p></div><span class="card-arrow">↗</span></div><a class="card-link" href="#menu-comidas" aria-controls="carta">Ver menú salado <span>↓</span></a></article>
+      </div>
+    </section>
+    <section class="catalog section" id="carta" aria-labelledby="catalog-title" hidden>
+      <div class="catalog-heading">
+        <p class="eyebrow">LA CARTA</p>
+        <h2 id="catalog-title">Algo rico para <em>cada momento.</em></h2>
+        <p>Estas son algunas de nuestras opciones caseras. Consultanos por disponibilidad y precios.</p>
+      </div>
+      <section class="menu-category" aria-labelledby="menu-pasteleria">
+        <h3 class="menu-category-title" id="menu-pasteleria">Pastelería y cosas dulces</h3>
+        <div class="catalog-grid">
+          <article class="menu-item">
+            <div class="menu-item-image menu-item-cakes" role="img" aria-label="Ilustración de torta"><span aria-hidden="true">🍰</span></div>
+            <div class="menu-item-copy"><p class="eyebrow">DULCE</p><h4>Tortas</h4><p>Tortas caseras para compartir en festejos o acompañar el cafecito.</p></div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-image menu-item-sweets" role="img" aria-label="Ilustración de pastelería"><span aria-hidden="true">🧁</span></div>
+            <div class="menu-item-copy"><p class="eyebrow">DULCE</p><h4>Pastelería</h4><p>Algo dulce y hecho en casa para compartir cuando tengas ganas.</p></div>
+          </article>
+        </div>
+        <button class="menu-back" type="button">← Volver a las categorías</button>
+      </section>
+      <section class="menu-category" aria-labelledby="menu-comidas">
+        <h3 class="menu-category-title" id="menu-comidas">Comidas saladas</h3>
+        <div class="catalog-grid">
+          <article class="menu-item">
+            <div class="menu-item-image menu-item-sandwich" role="img" aria-label="Ilustración de sándwich"><span aria-hidden="true">🥪</span></div>
+            <div class="menu-item-copy"><p class="eyebrow">SALADO</p><h4>Sánguches de mila</h4><p>Una opción casera y contundente para resolver una comida.</p></div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-image menu-item-pizza" role="img" aria-label="Ilustración de pizza"><span aria-hidden="true">🍕</span></div>
+            <div class="menu-item-copy"><p class="eyebrow">SALADO</p><h4>Pizzas</h4><p>Para compartir en una juntada o disfrutar en casa.</p></div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-image menu-item-roast" role="img" aria-label="Ilustración de comida para compartir"><span aria-hidden="true">🍖</span></div>
+            <div class="menu-item-copy"><p class="eyebrow">SALADO</p><h4>Perniles</h4><p>Una propuesta para compartir en reuniones y festejos.</p></div>
+          </article>
+          <article class="menu-item">
+            <div class="menu-item-image menu-item-pasta" role="img" aria-label="Ilustración de pasta"><span aria-hidden="true">🍝</span></div>
+            <div class="menu-item-copy"><p class="eyebrow">SALADO</p><h4>Pastas</h4><p>Comida casera para disfrutar en familia o con amigos.</p></div>
+          </article>
+        </div>
+        <button class="menu-back" type="button">← Volver a las categorías</button>
+      </section>
+    </section>
+    <section class="visit" id="visitanos"><div class="visit-mark">L<span>✳</span></div><div><p class="eyebrow">NOS ENCONTRÁS EN</p><h2>Cap. O. Cairo 909<br><em>Monte Grande</em></h2><p>Podés retirar por acá o consultar por entregas en la zona.</p></div><a class="button button-light" href="#contacto">Coordinar pedido <span>↗</span></a></section>
+    <section class="contact section" id="contacto"><p class="eyebrow">¿SE TE ANTOJÓ ALGO?</p><h2>Hablemos <em>por WhatsApp.</em></h2><p>Escribinos para consultar el menú, los precios y coordinar tu pedido.</p><span class="button button-muted" aria-disabled="true">WhatsApp · número pendiente</span></section>
+    <section class="map-section" aria-labelledby="map-title">
+      <div class="map-heading"><p class="eyebrow">CÓMO LLEGAR</p><h2 id="map-title">Estamos en <em>Monte Grande.</em></h2><p>Cap. O. Cairo 909, Monte Grande</p></div>
+      <iframe title="Mapa de Lemon Cakes & Others en Cap. O. Cairo 909, Monte Grande" src="https://maps.google.com/maps?q=Cap.%20O.%20Cairo%20909%2C%20Monte%20Grande%2C%20Buenos%20Aires&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+  </main>
+  <footer><a class="brand" href="#inicio"><img class="brand-logo" src="assets/lemon-cakes-logo.png" alt=""> lemon <b>cakes</b> <small>& others</small></a><p>Hecho en casa, en Monte Grande.</p><a href="https://www.instagram.com/lemonscakes_others/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>
