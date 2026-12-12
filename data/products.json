@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Tortas",
+    "category": "dulce",
+    "description": "Tortas caseras para compartir en festejos o acompañar el cafecito.",
+    "available": true,
+    "icon": "🍰"
+  },
+  {
+    "name": "Pastelería",
+    "category": "dulce",
+    "description": "Algo dulce y hecho en casa para compartir cuando tengas ganas.",
+    "available": true,
+    "icon": "🧁"
+  },
+  {
+    "name": "Sánguches de mila",
+    "category": "salado",
+    "description": "Una opción casera y contundente para resolver una comida.",
+    "available": true,
+    "icon": "🥪"
+  },
+  {
+    "name": "Pizzas",
+    "category": "salado",
+    "description": "Para compartir en una juntada o disfrutar en casa.",
+    "available": true,
+    "icon": "🍕"
+  },
+  {
+    "name": "Perniles",
+    "category": "salado",
+    "description": "Una propuesta para compartir en reuniones y festejos.",
+    "available": true,
+    "icon": "🍖"
+  },
+  {
+    "name": "Pastas",
+    "category": "salado",
+    "description": "Comida casera para disfrutar en familia o con amigos.",
+    "available": true,
+    "icon": "🍝"
+  }
+]

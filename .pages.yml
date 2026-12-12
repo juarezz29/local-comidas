@@ -1,0 +1,41 @@
+media:
+  input: assets/productos
+  output: assets/productos
+
+content:
+  - name: products
+    label: Productos
+    type: file
+    path: data/products.json
+    list: true
+    fields:
+      - name: name
+        label: Nombre
+        type: string
+        required: true
+      - name: category
+        label: Categoría
+        type: select
+        options:
+          values:
+            - { value: dulce, label: Dulce }
+            - { value: salado, label: Salado }
+      - name: description
+        label: Descripción
+        type: text
+      - name: price
+        label: Precio en pesos
+        type: number
+        options:
+          min: 0
+      - name: available
+        label: Disponible
+        type: boolean
+      - name: image
+        label: Foto
+        type: image
+        options:
+          extensions: [jpg, jpeg, png, webp]
+      - name: icon
+        label: Emoji de reemplazo si no hay foto
+        type: string
