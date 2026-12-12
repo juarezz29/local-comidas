@@ -51,3 +51,11 @@ Monte Grande, Buenos Aires
 El menú permite abrir las categorías de pastelería y comidas desde las tarjetas principales.
 
 Desde el catálogo también puede volver a las categorías mediante el botón **Volver a las categorías**.
+
+## Pendientes
+
+- Agregar el número de WhatsApp para habilitar el contacto directo.
+- Completar los precios y la disponibilidad de los productos.
+- Crear un panel de administración en una sección separada (`/admin`) para gestionar productos, precios, disponibilidad e imágenes.
+- Conectar el panel a un servicio con inicio de sesión y almacenamiento seguro; una carpeta separada por sí sola no protege el acceso.
+- Definir e incorporar métricas para visitas, consultas y, si se registran, pedidos o ventas.

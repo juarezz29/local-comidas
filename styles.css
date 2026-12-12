@@ -85,3 +85,47 @@ footer p,footer>a:last-child,footer>a:not(.brand){font-size:13px}
 .card-arrow{color:var(--red)}
 .offer-card:focus-within{outline-color:var(--green)}
 .menu-back:hover,.topbar nav a:hover,footer>a:hover{color:var(--green)}
+
+/* Keep the phone layout rules after the larger desktop type settings above. */
+@media(max-width:700px){
+  .topbar{height:auto;min-height:66px;padding:10px 5vw;gap:12px;flex-wrap:wrap}
+  .brand{font-size:20px}
+  .brand-logo{width:36px;height:36px}
+  .nav-cta{font-size:13px}
+  .hero{min-height:0;padding:48px 7vw 56px;grid-template-columns:minmax(0,1fr);gap:24px}
+  .hero h1{font-size:clamp(48px,12vw,68px);letter-spacing:-2px}
+  .intro{font-size:16px;line-height:1.7;max-width:100%}
+  .hero-actions{gap:16px;flex-wrap:wrap}
+  .hero-actions .button{max-width:100%}
+  .hero-index{bottom:18px;left:7vw}
+  .ticker{overflow:visible;white-space:normal;flex-wrap:wrap;justify-content:center;row-gap:10px}
+  .section{padding:64px 6vw}
+  .section-heading h2{font-size:clamp(40px,10vw,54px);letter-spacing:-1.5px}
+  .contact h2{font-size:clamp(40px,10vw,54px);letter-spacing:-1.5px}
+  .catalog-heading h2{font-size:clamp(38px,9vw,54px)}
+}
+@media(max-width:430px){
+  .hero{padding:40px 6vw 56px}
+  .hero h1{font-size:clamp(44px,12vw,56px)}
+  .hero-actions{align-items:flex-start;flex-direction:column;gap:8px}
+  .hero-actions p{margin:0}
+  .ticker{gap:12px;padding:15px 6vw;font-size:10px;letter-spacing:1.3px}
+}
+@media(min-width:701px) and (max-width:900px){
+  .topbar{height:auto;min-height:70px;padding:12px 5vw;gap:12px;flex-wrap:wrap}
+  .topbar nav{order:3;width:100%;justify-content:space-between;gap:12px;font-size:14px}
+  .brand{font-size:21px}
+  .brand-logo{width:38px;height:38px}
+  .hero{min-height:0;padding:54px 7vw 58px;grid-template-columns:minmax(0,1fr);gap:24px}
+  .hero h1{font-size:clamp(58px,9vw,76px);letter-spacing:-2px}
+  .intro{max-width:560px}
+  .hero-index{left:7vw}
+  .section{padding:72px 7vw}
+  .section-heading h2{font-size:clamp(48px,7vw,60px)}
+  .contact h2{font-size:clamp(48px,7vw,60px)}
+  .catalog-heading h2{font-size:clamp(44px,6vw,58px)}
+  .ticker{white-space:normal;flex-wrap:wrap;justify-content:center;row-gap:10px}
+}
+.ticker span{display:inline}
+.ticker i{font-style:normal}
+@media(max-width:700px){.ticker span:nth-of-type(n+3){display:inline}}
